@@ -13,7 +13,9 @@ class Blurt < Formula
   depends_on arch: :arm64
 
   def install
-    virtualenv_install_with_resources
+    venv = virtualenv_create(libexec, "python3.12")
+    venv.pip_install "blurt==#{version}"
+    bin.install_symlink Dir[libexec/"bin/blurt"]
   end
 
   def caveats
