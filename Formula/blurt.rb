@@ -3,8 +3,8 @@ class Blurt < Formula
 
   desc "On-device voice-to-text for macOS Apple Silicon. No cloud, no API keys"
   homepage "https://github.com/satyaborg/blurt"
-  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "c97fc40a9bcb5013c1626f285d4000ff07ca59f1ec8fea2d075b349edc3eeaf1"
+  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "2be3786c2400f01cadfd4d7ae8a84852a556a73405a54de9a5eff65e0e22711a"
   license "MIT"
 
   depends_on "portaudio"
@@ -14,7 +14,7 @@ class Blurt < Formula
 
   def install
     venv = virtualenv_create(libexec, "python3.12")
-    venv.pip_install "blurt==0.8.1#{version}"
+    venv.pip_install "blurt==#{version}"
     bin.install_symlink Dir[libexec/"bin/blurt"]
   end
 
