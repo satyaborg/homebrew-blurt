@@ -1,6 +1,4 @@
 class Blurt < Formula
-  include Language::Python::Virtualenv
-
   desc "On-device voice-to-text for macOS Apple Silicon. No cloud, no API keys"
   homepage "https://github.com/satyaborg/blurt"
   url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.8.2.tar.gz"
@@ -13,8 +11,9 @@ class Blurt < Formula
   depends_on arch: :arm64
 
   def install
-    venv = virtualenv_create(libexec, "python3.12")
-    venv.pip_install "blurt==#{version}"
+    python3 = Formula["python@3.12"].opt_bin/"python3.12"
+    system python3, "-m", "venv", libexec
+    system libexec/"bin/pip", "install", "blurt==#{version}"
     bin.install_symlink Dir[libexec/"bin/blurt"]
   end
 
