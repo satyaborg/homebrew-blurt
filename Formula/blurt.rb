@@ -1,8 +1,8 @@
 class Blurt < Formula
   desc "On-device voice-to-text for macOS Apple Silicon. No cloud, no API keys"
   homepage "https://github.com/satyaborg/blurt"
-  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.8.2.tar.gz"
-  sha256 "2be3786c2400f01cadfd4d7ae8a84852a556a73405a54de9a5eff65e0e22711a"
+  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.8.3.tar.gz"
+  sha256 "34ff5c7b58432ec48494cfc12c32a0f5a55769d28419d199e6c0dcf9cf041d35"
   license "MIT"
 
   depends_on "portaudio"
