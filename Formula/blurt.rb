@@ -1,8 +1,8 @@
 class Blurt < Formula
   desc "On-device voice-to-text for macOS Apple Silicon. No cloud, no API keys"
   homepage "https://github.com/satyaborg/blurt"
-  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.9.1.tar.gz"
-  sha256 "9e180070f3f5d7766e3b44161fad4307010de2d6a28f9183ffa5849255f0640c"
+  url "https://github.com/satyaborg/blurt/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "4631f93e075051ce23b693126775c82ef52383539cf5c1ed7220a38faa894057"
   license "MIT"
 
   depends_on "portaudio"
@@ -23,9 +23,10 @@ class Blurt < Formula
       and paste simulation. Grant access in:
         System Settings → Privacy & Security → Accessibility
 
-      First run will download the Whisper model (~3 GB).
+      First run will download the default Qwen3-ASR model (~1 GB).
 
-      Usage: hold right ⌘, speak, release — text pastes at cursor.
+      Usage: press the ` / ~ key, speak, then press it again to paste.
+      Run `blurt shortcut right-cmd` to restore the previous shortcut.
     EOS
   end
 
